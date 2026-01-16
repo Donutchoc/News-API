@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>News Explorer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>📰 News Explorer</h1>
+  <p>Search latest news from around the world</p>
+</header>
+
+<section class="search-box">
+  <form id="newsForm">
+    <input type="text" id="keyword" placeholder="Keyword (e.g. Microsoft)" required>
+    <input type="date" id="date">
+    <input type="text" id="domain" placeholder="Source (bbc.com)">
+    <select id="language">
+      <option value="en">English</option>
+      <option value="fr">French</option>
+      <option value="es">Spanish</option>
+    </select>
+    <button type="submit">Search</button>
+  </form>
+</section>
+
+<section id="newsResults" class="news-grid"></section>
+
+<script src="script.js"></script>
+</body>
+</html>
